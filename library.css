@@ -1,0 +1,42 @@
+/* Smatte Sagor – bibliotek/bokhylla. Skalar i #stage16 via container queries (cqh/cqw). */
+.library { inset: 0; padding: 3cqh 4cqw; color: #fff; overflow-y: auto; align-items: stretch; gap: 2cqh; }
+
+.lib-head { position: relative; text-align: center; }
+.lib-brand { margin: 0; font-size: clamp(22px, 6cqh, 52px); line-height: 1.05; color: var(--brand2); text-shadow: 0 3px 0 rgba(0,0,0,.28); }
+.lib-sub { margin: .3em 0 0; font-size: clamp(12px, 2.8cqh, 22px); opacity: .9; }
+
+/* hem-knapp (📚) i spelaren, top-left så den ej krockar med föräldragrind top-right */
+.home-btn { position: absolute; top: 2cqh; left: 2.5cqw; z-index: 5; background: rgba(255,255,255,.2); color: #fff;
+  border-radius: 999px; width: clamp(30px, 5cqh, 46px); height: clamp(30px, 5cqh, 46px); font-size: clamp(15px, 3cqh, 24px); line-height: 1; }
+
+.lib-filters { display: flex; flex-wrap: wrap; gap: 1cqw 1.2cqw; justify-content: center; }
+.lib-chip { font-family: inherit; font-weight: 700; font-size: clamp(11px, 2.4cqh, 18px); color: #fff;
+  background: rgba(255,255,255,.14); border-radius: 999px; padding: .4em 1em; transition: background .12s, transform .08s; }
+.lib-chip:active { transform: scale(.96); }
+.lib-chip.on { background: var(--brand2); color: #5a2a00; font-weight: 800; }
+
+.lib-grid { display: flex; flex-wrap: wrap; gap: 2.4cqh 2.2cqw; justify-content: center; align-content: flex-start; padding-bottom: 2cqh; }
+.lib-empty { text-align: center; opacity: .8; font-size: clamp(13px, 3cqh, 22px); }
+
+.lib-card { font-family: inherit; text-align: center; background: transparent; display: flex; flex-direction: column;
+  align-items: center; gap: .5cqh; width: clamp(110px, 25cqw, 240px); transition: transform .1s; }
+.lib-card:active { transform: translateY(1cqh) scale(.98); }
+.lib-card:hover .lib-cover { filter: brightness(1.04); }
+
+.lib-cover-wrap { position: relative; width: 100%; }
+.lib-cover { width: 100%; aspect-ratio: 4/3; border-radius: 2cqw; background-size: cover; background-position: center;
+  background-color: #efe7d6; box-shadow: var(--shadow); border: .5cqh solid rgba(255,255,255,.9); }
+.lib-cover.noimg { background: #efe7d6; }
+
+.lib-tag { position: absolute; top: .8cqh; right: .8cqh; font-size: clamp(9px, 1.9cqh, 14px); font-weight: 800;
+  padding: .25em .6em; border-radius: 999px; box-shadow: var(--shadow); }
+.lib-tag.free { background: var(--good); color: #fff; }
+.lib-tag.premium { background: var(--brand2); color: #5a2a00; }
+
+.lib-progress { position: absolute; bottom: .8cqh; left: .8cqh; font-size: clamp(9px, 1.9cqh, 14px); font-weight: 800;
+  color: #fff; background: rgba(20,30,55,.66); padding: .2em .55em; border-radius: 999px; }
+/* full pott → guld, extra uppmuntran */
+.lib-progress.full { background: var(--brand2); color: #5a2a00; }
+
+.lib-title { margin: .3cqh 0 0; font-size: clamp(12px, 2.9cqh, 22px); line-height: 1.1; color: #fff; }
+.lib-grade { font-size: clamp(10px, 2.2cqh, 16px); color: var(--brand2); font-weight: 700; }
