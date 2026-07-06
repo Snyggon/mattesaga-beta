@@ -4,8 +4,17 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
   <title>Smatte Sagor</title>
-  <link rel="stylesheet" href="player.css?v=mr6i2jrc" />
-  <link rel="stylesheet" href="library.css?v=mr6i2jrc" />
+  <!-- App-känsla: standalone (fullskärm utan webbläsar-chrome) när sidan läggs till på hemskärmen -->
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Smatte Sagor" />
+  <meta name="theme-color" content="#0c1325" />
+  <link rel="manifest" href="manifest.webmanifest?v=mr8zv33b" />
+  <link rel="apple-touch-icon" href="icon.png" />
+  <link rel="icon" href="icon.png" />
+  <link rel="stylesheet" href="player.css?v=mr8zv33b" />
+  <link rel="stylesheet" href="library.css?v=mr8zv33b" />
 </head>
 <body>
   <div id="app" aria-live="polite"><div id="loading">Laddar…</div></div>
@@ -40,7 +49,7 @@
   <script src="widgets/shapes.js"></script>
   <script src="widgets/symmetry.js"></script>
   <script src="widgets/volume.js"></script>
-  <script src="player.js?v=mr6i2jrc"></script>
-  <script src="web-library.js?v=mr6i2jrc"></script>
+  <script src="player.js?v=mr8zv33b"></script>
+  <script src="web-library.js?v=mr8zv33b"></script>
 </body>
 </html>

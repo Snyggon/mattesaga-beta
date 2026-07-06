@@ -1,0 +1,32 @@
+{
+  "name": "Smatte Sagor",
+  "short_name": "Smatte Sagor",
+  "description": "Interaktiva mattesagor för barn – läs, lyssna och lös.",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#0c1325",
+  "theme_color": "#0c1325",
+  "lang": "sv",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
