@@ -40,3 +40,15 @@
 
 .lib-title { margin: .3cqh 0 0; font-size: clamp(12px, 2.9cqh, 22px); line-height: 1.1; color: #fff; }
 .lib-grade { font-size: clamp(10px, 2.2cqh, 16px); color: var(--brand2); font-weight: 700; }
+
+/* ---- Paywall (i .sheet > .gate, delar knapp-/gate-stil med player.css) ---- */
+.paywall .pw-price { display: flex; align-items: baseline; justify-content: center; gap: .3em; margin: .4em 0 .2em; }
+.paywall .pw-amount { font-size: clamp(26px, 7cqh, 54px); font-weight: 900; color: var(--brand2); line-height: 1; }
+.paywall .pw-per { font-size: clamp(13px, 3cqh, 22px); font-weight: 700; opacity: .85; }
+.pw-msg { min-height: 1.2em; font-size: clamp(11px, 2.5cqh, 17px); font-weight: 700; text-align: center; }
+.pw-msg.ok { color: var(--good, #3ec46d); }
+.pw-msg.err { color: #ff9a76; }
+.pw-links { display: flex; align-items: center; justify-content: center; gap: .5em; margin-top: .4em; flex-wrap: wrap; }
+.pw-links a { color: var(--brand2); text-decoration: underline; font-size: clamp(11px, 2.4cqh, 16px); font-weight: 700; }
+.pw-links .pw-dot { opacity: .6; }
+.paywall .pw-close { margin-top: .2em; }

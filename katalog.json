@@ -1,7 +1,7 @@
 {
   "app": "Smatte Sagor",
-  "version": "aba1be9f",
-  "updated": "2026-07-06",
+  "version": "25cbac66",
+  "updated": "2026-07-12",
   "count": 12,
   "free": 1,
   "sagor": [
@@ -80,8 +80,8 @@
       "cover": "sagor/ak2-skordefesten/assets/cover.webp",
       "story": "sagor/ak2-skordefesten/story.json",
       "base": "sagor/ak2-skordefesten/",
-      "bytes": 3842701,
-      "v": "18d2342e"
+      "bytes": 3446702,
+      "v": "4fe50381"
     },
     {
       "slug": "ak2-sixten-och-kottleken-i-susselskogen",
