@@ -1,0 +1,7 @@
+{
+  "instruction": "the running scientist must be Professor Knorr exactly as his reference: a tall lanky PURPLE monster with purple skin everywhere (face, hands), two curly ram horns, round spectacles, a long nose, NO human hair, NOT a human; keep his panicked running pose and polka-dot lab coat",
+  "engine": "nano-banana",
+  "refs": [
+    "Professor_Knorr.png"
+  ]
+}

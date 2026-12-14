@@ -30,6 +30,7 @@
         if (s.image) s.image.file = pre(s.image.file);
         if (s.audio) s.audio.file = pre(s.audio.file);
         if (s.interaction && s.interaction.promptAudio) s.interaction.promptAudio = pre(s.interaction.promptAudio);
+        if (s.interaction && Array.isArray(s.interaction.optionAudio)) s.interaction.optionAudio = s.interaction.optionAudio.map(pre);
       });
       P.onHome = render;
       P.boot(story);

@@ -1,0 +1,7 @@
+{
+  "instruction": "redraw the small teal furry monster on the left so it matches the reference: EXACTLY FOUR eyes — one eye on top of the face and three eyes in a row below it, the middle one the largest — two thin antennae with little teal balls, no eye-stalks, no horns; keep its worried expression and position",
+  "engine": "nano-banana",
+  "refs": [
+    "Bubbel.png"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "instruction": "on the blanket there must be EXACTLY FIVE food items and nothing else, lying in one neat straight horizontal row with even gaps, from left to right: red raspberry, walnut, red raspberry, walnut, red raspberry; after the last raspberry leave one empty gap of the same size where the next item would go; remove every other berry, nut and cashew from the blanket; the hedgehog's basket may stay; keep the fox, the hedgehog and the mouse unchanged",
+  "engine": "nano-banana",
+  "refs": []
+}

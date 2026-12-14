@@ -1,8 +1,8 @@
 {
   "app": "Smatte Sagor",
-  "version": "25cbac66",
-  "updated": "2026-07-12",
-  "count": 12,
+  "version": "e4bcfe93",
+  "updated": "2026-12-14",
+  "count": 14,
   "free": 1,
   "sagor": [
     {
@@ -15,8 +15,8 @@
       "cover": "sagor/ak1-pickniken/assets/cover.webp",
       "story": "sagor/ak1-pickniken/story.json",
       "base": "sagor/ak1-pickniken/",
-      "bytes": 5330501,
-      "v": "8b55a59c"
+      "bytes": 6006588,
+      "v": "f83c6ac5"
     },
     {
       "slug": "ak1-storsvans-lilla-present",
@@ -28,8 +28,21 @@
       "cover": "sagor/ak1-storsvans-lilla-present/assets/cover.webp",
       "story": "sagor/ak1-storsvans-lilla-present/story.json",
       "base": "sagor/ak1-storsvans-lilla-present/",
-      "bytes": 3721761,
-      "v": "966362db"
+      "bytes": 3884385,
+      "v": "b3e06ae6"
+    },
+    {
+      "slug": "ak2-blasiga-marknadsdagen",
+      "title": "Blåsiga marknadsdagen",
+      "grade": "2",
+      "subject": "Matte",
+      "free": false,
+      "tillagd": "2026-08-22",
+      "cover": "sagor/ak2-blasiga-marknadsdagen/assets/cover.webp",
+      "story": "sagor/ak2-blasiga-marknadsdagen/story.json",
+      "base": "sagor/ak2-blasiga-marknadsdagen/",
+      "bytes": 3813799,
+      "v": "49dc6ca7"
     },
     {
       "slug": "ak2-brummet-pa-askberget",
@@ -41,8 +54,8 @@
       "cover": "sagor/ak2-brummet-pa-askberget/assets/cover.webp",
       "story": "sagor/ak2-brummet-pa-askberget/story.json",
       "base": "sagor/ak2-brummet-pa-askberget/",
-      "bytes": 3675970,
-      "v": "2d15e363"
+      "bytes": 5024244,
+      "v": "87f84618"
     },
     {
       "slug": "ak2-klocktornet",
@@ -54,8 +67,8 @@
       "cover": "sagor/ak2-klocktornet/assets/cover.webp",
       "story": "sagor/ak2-klocktornet/story.json",
       "base": "sagor/ak2-klocktornet/",
-      "bytes": 3682035,
-      "v": "a30d2261"
+      "bytes": 5874318,
+      "v": "fc148e8c"
     },
     {
       "slug": "ak2-murre-mullvad-och-den-borttappade-skatte",
@@ -67,8 +80,8 @@
       "cover": "sagor/ak2-murre-mullvad-och-den-borttappade-skatte/assets/cover.webp",
       "story": "sagor/ak2-murre-mullvad-och-den-borttappade-skatte/story.json",
       "base": "sagor/ak2-murre-mullvad-och-den-borttappade-skatte/",
-      "bytes": 3939263,
-      "v": "920c0e45"
+      "bytes": 5275304,
+      "v": "ac66fb87"
     },
     {
       "slug": "ak2-skordefesten",
@@ -80,8 +93,8 @@
       "cover": "sagor/ak2-skordefesten/assets/cover.webp",
       "story": "sagor/ak2-skordefesten/story.json",
       "base": "sagor/ak2-skordefesten/",
-      "bytes": 3446702,
-      "v": "4fe50381"
+      "bytes": 5481399,
+      "v": "5b3c29cd"
     },
     {
       "slug": "ak2-sixten-och-kottleken-i-susselskogen",
@@ -93,8 +106,21 @@
       "cover": "sagor/ak2-sixten-och-kottleken-i-susselskogen/assets/cover.webp",
       "story": "sagor/ak2-sixten-och-kottleken-i-susselskogen/story.json",
       "base": "sagor/ak2-sixten-och-kottleken-i-susselskogen/",
-      "bytes": 3978754,
-      "v": "45d5bcde"
+      "bytes": 5342080,
+      "v": "904fc97d"
+    },
+    {
+      "slug": "ak3-ballongfarden",
+      "title": "Ballongfärden till Glittersjön",
+      "grade": "3",
+      "subject": "Matte",
+      "free": false,
+      "tillagd": "2026-12-13",
+      "cover": "sagor/ak3-ballongfarden/assets/cover.webp",
+      "story": "sagor/ak3-ballongfarden/story.json",
+      "base": "sagor/ak3-ballongfarden/",
+      "bytes": 6998623,
+      "v": "4ff0cd55"
     },
     {
       "slug": "ak3-natten-det-regnade-glimmerstenar",
@@ -106,8 +132,8 @@
       "cover": "sagor/ak3-natten-det-regnade-glimmerstenar/assets/cover.webp",
       "story": "sagor/ak3-natten-det-regnade-glimmerstenar/story.json",
       "base": "sagor/ak3-natten-det-regnade-glimmerstenar/",
-      "bytes": 3716829,
-      "v": "004e0648"
+      "bytes": 4960924,
+      "v": "307fb8af"
     },
     {
       "slug": "ak3-skattjakten",
@@ -119,8 +145,8 @@
       "cover": "sagor/ak3-skattjakten/assets/cover.webp",
       "story": "sagor/ak3-skattjakten/story.json",
       "base": "sagor/ak3-skattjakten/",
-      "bytes": 5302838,
-      "v": "79d32fbc"
+      "bytes": 6914219,
+      "v": "6cb19927"
     },
     {
       "slug": "ak4-slemfestivalen",
@@ -132,12 +158,12 @@
       "cover": "sagor/ak4-slemfestivalen/assets/cover.webp",
       "story": "sagor/ak4-slemfestivalen/story.json",
       "base": "sagor/ak4-slemfestivalen/",
-      "bytes": 5315982,
-      "v": "00f888c4"
+      "bytes": 7130314,
+      "v": "5de920b8"
     },
     {
       "slug": "ak5-monsterbageriet",
-      "title": "Bubbel & Gorm och det fullständigt katastrofala monster-bageriet",
+      "title": "Bubbel & Gorm och det fullständigt katastrofala monsterbageriet",
       "grade": "5",
       "subject": "Matte",
       "free": false,
@@ -145,8 +171,8 @@
       "cover": "sagor/ak5-monsterbageriet/assets/cover.webp",
       "story": "sagor/ak5-monsterbageriet/story.json",
       "base": "sagor/ak5-monsterbageriet/",
-      "bytes": 6335163,
-      "v": "95b71892"
+      "bytes": 6898957,
+      "v": "a689c754"
     },
     {
       "slug": "ak6-rymdraketen",
@@ -158,8 +184,8 @@
       "cover": "sagor/ak6-rymdraketen/assets/cover.webp",
       "story": "sagor/ak6-rymdraketen/story.json",
       "base": "sagor/ak6-rymdraketen/",
-      "bytes": 8719974,
-      "v": "b0667e5e"
+      "bytes": 9890037,
+      "v": "2e0c0f3c"
     }
   ]
 }

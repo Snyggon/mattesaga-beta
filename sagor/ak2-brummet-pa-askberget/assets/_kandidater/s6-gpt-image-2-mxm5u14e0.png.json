@@ -1,0 +1,8 @@
+{
+  "instruction": "move the grey squirrel so he stands on the ground BESIDE the hedgehog (to her right, between the hedgehog and the bear), not behind her; the squirrel's whole body from head to feet, his paws and his big bushy grey tail are fully visible, clearly separate from the hedgehog; the hedgehog's yellow kerchief has no squirrel head above it",
+  "engine": "gpt-image-2",
+  "refs": [
+    "Storsvans.png",
+    "Iris.png"
+  ]
+}

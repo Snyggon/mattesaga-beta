@@ -133,7 +133,14 @@
   function topbar() {
     var dots = el("div", { id: "dots" });
     STORY.scenes.forEach(function (s, idx) {
-      dots.appendChild(el("div", { class: "dot" + (idx < state.i ? " done" : idx === state.i ? " now" : "") }));
+      dots.appendChild(el("div", {
+        class: "dot" + (idx < state.i ? " done" : idx === state.i ? " now" : ""),
+        role: "button", tabindex: "0",
+        title: "Gå till sida " + (idx + 1),
+        "aria-label": "Gå till sida " + (idx + 1) + (s.title ? ": " + s.title : ""),
+        onclick: function () { goStory(idx); },
+        onkeydown: function (e) { if (e.key === "Enter" || e.key === " " || e.key === "Spacebar" || e.keyCode === 13 || e.keyCode === 32) { e.preventDefault(); goStory(idx); } },
+      }));
     });
     var ts = totalStars();
     var mute = el("button", { id: "mute", class: TTS.isMuted() ? "off" : "", title: "Ljud på/av",
@@ -277,6 +284,9 @@
     var attempts = 0, solved = false;
     var api = {
       config: it.config,
+      // Läs upp ett förinspelat klipp (t.ex. ett svarsalternativ). Respekterar mute och
+      // stoppar pågående berättar-/frågeljud först.
+      play: function (src) { hush(); if (src) Narrator.play(src); },
       wrong: function () {
         if (solved) return;
         var h = it.hints || [];
@@ -286,7 +296,10 @@
       },
       solved: function () {
         if (solved) return; solved = true;
-        var stars = attempts === 0 ? 3 : attempts <= 2 ? 2 : 1;
+        // Pedagogiskt lås (CLAUDE.md §4B + AGENTS.md §2): widget-fel ger 0 stjärnor, inte 3.
+        // Felfritt moment = 3 stjärnor; ett enda fel = 0 för det momentet (hint-stegen finns kvar,
+        // barnet får alltid lösa uppgiften klart). Var tidigare 3/2/1 — koden bröt mot låset.
+        var stars = attempts === 0 ? 3 : 0;
         state.stars[s.id] = stars;
       try { var _sl = STORY.meta && STORY.meta.slug; if (_sl) localStorage.setItem("mattesaga_progress_" + _sl, JSON.stringify(state.stars)); } catch (e) {}
         feedback.className = "feedback win";
@@ -309,7 +322,7 @@
       el("p", { class: "ask", text: it.prompt }),
       (it.promptAudio || TTS.available()) ? el("button", { class: "tts-btn", title: "Läs frågan", "aria-label": "Läs upp frågan", onclick: readAsk }, ["🔊"]) : null,
     ]);
-    var denseTypes = ["add-subtract", "number-line", "place-value", "groups", "fraction", "money", "symmetry", "measure", "bar-chart", "sequence", "shapes", "percent", "coordinate", "equation", "area", "mean", "volume"];
+    var denseTypes = ["add-subtract", "number-line", "place-value", "groups", "fraction", "money", "symmetry", "measure", "bar-chart", "sequence", "shapes", "percent", "coordinate", "equation", "area", "mean", "volume", "sort-drag", "timing-tap"];
     var dense = denseTypes.indexOf(it.type) >= 0 ? " dense" : "";
     var body = el("div", { class: "math-body" + dense }, [widgetBox]);
     var foot = el("div", { class: "foot", "data-tag": it.type === "reading-question" ? "Läsfråga" : "Matteuppdrag" }, [feedback, next]);

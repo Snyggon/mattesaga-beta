@@ -41,7 +41,9 @@ button { font-family: inherit; cursor: pointer; border: none; }
 /* topbar */
 #topbar { display: flex; align-items: center; gap: 2cqw; padding: 1.6cqh 2.5cqw; color: #fff; }
 #dots { display: flex; gap: 0.8cqw; flex: 1; flex-wrap: wrap; }
-.dot { width: 1.4cqh; height: 1.4cqh; border-radius: 50%; background: rgba(255,255,255,.25); }
+.dot { width: 1.4cqh; height: 1.4cqh; border-radius: 50%; background: rgba(255,255,255,.25); cursor: pointer; padding: 0; border: none; transition: transform .1s, background .15s, box-shadow .15s; }
+.dot:hover { transform: scale(1.35); background: rgba(255,255,255,.55); }
+.dot:focus-visible { outline: .35cqh solid #fff; outline-offset: .3cqh; }
 .dot.done { background: var(--brand2); } .dot.now { background: #fff; box-shadow: 0 0 0 .4cqh rgba(255,255,255,.3); }
 #stars { font-size: 2.4cqh; font-weight: 800; }
 
@@ -125,7 +127,7 @@ button { font-family: inherit; cursor: pointer; border: none; }
 .addrow { align-items: center; gap: 2cqw; max-width: 96cqw; }
 .addgroup { gap: .4cqh; padding: .8cqh 1cqw; background: #fff7ec; border-radius: 1.4cqh; border: 2px dashed #ffcf99; max-width: 44cqw; }
 .addgroup .token { font-size: clamp(12px, 2.9cqh, 22px); border-radius: 1cqh; padding: .1em .14em; }
-.op { font-size: clamp(18px,4cqh,32px); font-weight: 900; color: var(--ink); }
+.op { font-size: clamp(20px,4.6cqh,36px); font-weight: 900; color: #fff; text-shadow: 0 .2cqh .5cqh rgba(0,0,0,.45); }
 .answer-display { font-size: clamp(20px,4.4cqh,34px); font-weight: 900; min-width: 10cqh; text-align: center;
   background: #fff; border: 3px solid #efe3cd; border-radius: 1.4cqh; padding: .05em .3em; }
 .addsum { align-items: center; gap: 2cqw; }

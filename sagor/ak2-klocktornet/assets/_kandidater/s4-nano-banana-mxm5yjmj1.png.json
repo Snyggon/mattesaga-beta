@@ -1,0 +1,5 @@
+{
+  "instruction": "remove the single loose gear lying at the far left front of the table (in front of the left bundle, near the squirrel), so that exactly FOUR loose gears remain; keep the three tied bundles and everything else unchanged",
+  "engine": "nano-banana",
+  "refs": []
+}

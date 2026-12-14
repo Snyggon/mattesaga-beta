@@ -1,0 +1,5 @@
+{
+  "instruction": "redraw the hands on the tower clock face so it shows SEVEN o'clock: the long minute hand points straight UP to the 12 position; the short hour hand points DOWN and to the LEFT, toward the 7 position (about 7 o'clock, lower-left of the dial). It must NOT show 3 o'clock. Plain dial with no numerals",
+  "engine": "gpt-image-2",
+  "refs": []
+}

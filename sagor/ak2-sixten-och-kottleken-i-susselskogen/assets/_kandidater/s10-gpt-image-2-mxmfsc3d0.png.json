@@ -1,0 +1,7 @@
+{
+  "instruction": "replace the realistic brown tortoise with the reference character Sixten: a cute round cartoon tortoise with light sage-green skin, big round friendly eyes, rosy cheeks and an olive-green shell, same pose, laying the shiny pebble on the moss; remove the fallen orange autumn leaves from the ground",
+  "engine": "gpt-image-2",
+  "refs": [
+    "Sixten.png"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "instruction": "remove ONE honey pot from the top row of the shelf so the top row has exactly THREE whole pots and the lower row has exactly THREE whole pots (six whole pots in total on the shelf); everything else unchanged",
+  "engine": "gpt-image-2",
+  "refs": []
+}

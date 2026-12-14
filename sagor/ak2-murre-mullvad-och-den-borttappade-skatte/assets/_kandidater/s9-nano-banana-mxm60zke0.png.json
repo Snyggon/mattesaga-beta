@@ -1,0 +1,7 @@
+{
+  "instruction": "Add one more character in the empty space at the far right edge, next to the hedgehog: a cute grey squirrel exactly like the reference picture (grey fur, white belly, huge bushy grey tail curling up, small brown acorn cap on its head, no glasses, no clothes), standing on the ground and pointing happily at the grid paper. Keep the fox, mole, hedgehog, table and background unchanged.",
+  "engine": "nano-banana",
+  "refs": [
+    "Storsvans.png"
+  ]
+}

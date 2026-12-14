@@ -1,0 +1,5 @@
+{
+  "instruction": "remove loose gears from the table so that exactly FOUR loose single gears remain lying on the table, next to the three tied bundles; keep the three bundles exactly as they are",
+  "engine": "nano-banana",
+  "refs": []
+}

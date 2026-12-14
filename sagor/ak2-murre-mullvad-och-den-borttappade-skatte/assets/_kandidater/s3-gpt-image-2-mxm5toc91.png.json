@@ -1,0 +1,8 @@
+{
+  "instruction": "Move the mustard-yellow knitted vest from the fox to the mole: the dark grey mole (Murre, crying, round glasses) wears a mustard-yellow knitted vest and has NO tail at all; the orange fox (Rufus) wears NO vest, only his green scarf and brown satchel strap, with his orange fur and white chest visible. Keep everything else the same.",
+  "engine": "gpt-image-2",
+  "refs": [
+    "Murre.png",
+    "Rufus.png"
+  ]
+}
