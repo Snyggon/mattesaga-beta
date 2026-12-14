@@ -15,7 +15,7 @@
       "cover": "sagor/ak1-pickniken/assets/cover.webp",
       "story": "sagor/ak1-pickniken/story.json",
       "base": "sagor/ak1-pickniken/",
-      "bytes": 6006588,
+      "bytes": 5380162,
       "v": "f83c6ac5"
     },
     {
@@ -54,7 +54,7 @@
       "cover": "sagor/ak2-brummet-pa-askberget/assets/cover.webp",
       "story": "sagor/ak2-brummet-pa-askberget/story.json",
       "base": "sagor/ak2-brummet-pa-askberget/",
-      "bytes": 5024244,
+      "bytes": 4088270,
       "v": "87f84618"
     },
     {
@@ -67,7 +67,7 @@
       "cover": "sagor/ak2-klocktornet/assets/cover.webp",
       "story": "sagor/ak2-klocktornet/story.json",
       "base": "sagor/ak2-klocktornet/",
-      "bytes": 5874318,
+      "bytes": 4275511,
       "v": "fc148e8c"
     },
     {
@@ -80,7 +80,7 @@
       "cover": "sagor/ak2-murre-mullvad-och-den-borttappade-skatte/assets/cover.webp",
       "story": "sagor/ak2-murre-mullvad-och-den-borttappade-skatte/story.json",
       "base": "sagor/ak2-murre-mullvad-och-den-borttappade-skatte/",
-      "bytes": 5275304,
+      "bytes": 4366344,
       "v": "ac66fb87"
     },
     {
@@ -93,7 +93,7 @@
       "cover": "sagor/ak2-skordefesten/assets/cover.webp",
       "story": "sagor/ak2-skordefesten/story.json",
       "base": "sagor/ak2-skordefesten/",
-      "bytes": 5481399,
+      "bytes": 4275023,
       "v": "5b3c29cd"
     },
     {
@@ -106,7 +106,7 @@
       "cover": "sagor/ak2-sixten-och-kottleken-i-susselskogen/assets/cover.webp",
       "story": "sagor/ak2-sixten-och-kottleken-i-susselskogen/story.json",
       "base": "sagor/ak2-sixten-och-kottleken-i-susselskogen/",
-      "bytes": 5342080,
+      "bytes": 4273360,
       "v": "904fc97d"
     },
     {
@@ -132,7 +132,7 @@
       "cover": "sagor/ak3-natten-det-regnade-glimmerstenar/assets/cover.webp",
       "story": "sagor/ak3-natten-det-regnade-glimmerstenar/story.json",
       "base": "sagor/ak3-natten-det-regnade-glimmerstenar/",
-      "bytes": 4960924,
+      "bytes": 4069080,
       "v": "307fb8af"
     },
     {
@@ -145,7 +145,7 @@
       "cover": "sagor/ak3-skattjakten/assets/cover.webp",
       "story": "sagor/ak3-skattjakten/story.json",
       "base": "sagor/ak3-skattjakten/",
-      "bytes": 6914219,
+      "bytes": 5823452,
       "v": "6cb19927"
     },
     {
@@ -158,7 +158,7 @@
       "cover": "sagor/ak4-slemfestivalen/assets/cover.webp",
       "story": "sagor/ak4-slemfestivalen/story.json",
       "base": "sagor/ak4-slemfestivalen/",
-      "bytes": 7130314,
+      "bytes": 5634226,
       "v": "5de920b8"
     },
     {
@@ -171,7 +171,7 @@
       "cover": "sagor/ak5-monsterbageriet/assets/cover.webp",
       "story": "sagor/ak5-monsterbageriet/story.json",
       "base": "sagor/ak5-monsterbageriet/",
-      "bytes": 6898957,
+      "bytes": 6643187,
       "v": "a689c754"
     },
     {
@@ -184,7 +184,7 @@
       "cover": "sagor/ak6-rymdraketen/assets/cover.webp",
       "story": "sagor/ak6-rymdraketen/story.json",
       "base": "sagor/ak6-rymdraketen/",
-      "bytes": 9890037,
+      "bytes": 8880506,
       "v": "2e0c0f3c"
     }
   ]
