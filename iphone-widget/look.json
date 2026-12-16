@@ -1,0 +1,15 @@
+{
+  "level": 4,
+  "use": "personal",
+  "core": "Today's math story from Smatte Sagor: its real title, its school grade, a way to open it and a button for another story",
+  "asked": "",
+  "theme": true,
+  "build": "word",
+  "things": ["picture book", "bookmark ribbon", "reward star", "bookshelf", "grade badge", "night sky"],
+  "ideas": [
+    {"name": "Night sky star", "body": "deep navy ground like the app, one gold star badge, white title", "holds": "the star holds the grade number, the title leads beside it", "detail": "no scene, no sky dots, no cover art", "own": true, "ground": "#0C1325 #FFFFFF #FFC83D #8FA3D9; dark twin #0C1325", "type": "rounded", "rows": "star with grade, then title and a meta line", "fit": 5},
+    {"name": "Bookmark ribbon", "body": "warm white page with a tall coral ribbon hanging from the top edge", "holds": "the ribbon holds the grade, the title fills the page", "detail": "no page lines, no book spine", "own": false, "ground": "#FFF8EE #1D2433 #E8503A #6B7280; dark twin #1B1410", "type": "rounded", "rows": "small ribbon tag then title", "fit": 4},
+    {"name": "Book on shelf", "body": "teal ground, one flat book shape with a pale spine band", "holds": "the book face holds the title, the spine holds the grade", "detail": "no shelf wood, no other books", "own": false, "ground": "#0E6B6B #FFFFFF #FFD66B #BFE5E0; dark twin #083F3F", "type": "default", "rows": "spine block with grade then title", "fit": 3},
+    {"name": "Plain card", "body": "white card, ink title, gray meta, one blue for icon and grade", "holds": "title as headline, grade as a blue word", "detail": "no object at all", "own": false, "ground": "#FFFFFF #111827 #2F6FED #6B7280; dark twin #121419", "type": "default", "rows": "grade word, then title", "fit": 4, "calm": true}
+  ]
+}
